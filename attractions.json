@@ -1,0 +1,173 @@
+[
+    {
+        "id": 1,
+        "name": "Egyptian Museum",
+        "category": "Museums",
+        "governorate": "Cairo",
+        "price": 200.0,
+        "rating": 4.8,
+        "visit_time": 3.0
+    },
+    {
+        "id": 2,
+        "name": "Grand Egyptian Museum",
+        "category": "Museums",
+        "governorate": "Giza",
+        "price": 250.0,
+        "rating": 4.9,
+        "visit_time": 4.0
+    },
+    {
+        "id": 3,
+        "name": "Nubian Museum",
+        "category": "Museums",
+        "governorate": "Aswan",
+        "price": 100.0,
+        "rating": 4.5,
+        "visit_time": 2.0
+    },
+    {
+        "id": 4,
+        "name": "Bibliotheca Alexandrina",
+        "category": "Museums",
+        "governorate": "Alexandria",
+        "price": 70.0,
+        "rating": 4.6,
+        "visit_time": 2.0
+    },
+    {
+        "id": 5,
+        "name": "Pyramids of Giza",
+        "category": "Historical Sites",
+        "governorate": "Giza",
+        "price": 400.0,
+        "rating": 4.9,
+        "visit_time": 4.0
+    },
+    {
+        "id": 6,
+        "name": "Karnak Temple",
+        "category": "Historical Sites",
+        "governorate": "Luxor",
+        "price": 150.0,
+        "rating": 4.8,
+        "visit_time": 3.0
+    },
+    {
+        "id": 7,
+        "name": "Abu Simbel",
+        "category": "Historical Sites",
+        "governorate": "Aswan",
+        "price": 250.0,
+        "rating": 4.9,
+        "visit_time": 3.0
+    },
+    {
+        "id": 8,
+        "name": "Salah El Din Citadel",
+        "category": "Historical Sites",
+        "governorate": "Cairo",
+        "price": 120.0,
+        "rating": 4.5,
+        "visit_time": 2.0
+    },
+    {
+        "id": 9,
+        "name": "Ras Mohamed",
+        "category": "Nature",
+        "governorate": "South Sinai",
+        "price": 150.0,
+        "rating": 4.7,
+        "visit_time": 5.0
+    },
+    {
+        "id": 10,
+        "name": "White Desert",
+        "category": "Nature",
+        "governorate": "New Valley",
+        "price": 200.0,
+        "rating": 4.8,
+        "visit_time": 6.0
+    },
+    {
+        "id": 11,
+        "name": "Siwa Oasis",
+        "category": "Nature",
+        "governorate": "Matrouh",
+        "price": 100.0,
+        "rating": 4.6,
+        "visit_time": 8.0
+    },
+    {
+        "id": 12,
+        "name": "Mount Sinai",
+        "category": "Adventure",
+        "governorate": "South Sinai",
+        "price": 50.0,
+        "rating": 4.7,
+        "visit_time": 6.0
+    },
+    {
+        "id": 13,
+        "name": "Blue Hole Diving",
+        "category": "Adventure",
+        "governorate": "South Sinai",
+        "price": 500.0,
+        "rating": 4.8,
+        "visit_time": 4.0
+    },
+    {
+        "id": 14,
+        "name": "Sandboarding Fayoum",
+        "category": "Adventure",
+        "governorate": "Fayoum",
+        "price": 150.0,
+        "rating": 4.4,
+        "visit_time": 3.0
+    },
+    {
+        "id": 15,
+        "name": "Khan El Khalili",
+        "category": "Cultural Attractions",
+        "governorate": "Cairo",
+        "price": 0.0,
+        "rating": 4.5,
+        "visit_time": 2.0
+    },
+    {
+        "id": 16,
+        "name": "El Moez Street",
+        "category": "Cultural Attractions",
+        "governorate": "Cairo",
+        "price": 0.0,
+        "rating": 4.6,
+        "visit_time": 2.0
+    },
+    {
+        "id": 17,
+        "name": "Nubian Village",
+        "category": "Cultural Attractions",
+        "governorate": "Aswan",
+        "price": 80.0,
+        "rating": 4.7,
+        "visit_time": 3.0
+    },
+    {
+        "id": 18,
+        "name": "Luxor Souq",
+        "category": "Cultural Attractions",
+        "governorate": "Luxor",
+        "price": 20.0,
+        "rating": 4.2,
+        "visit_time": 1.0
+    },
+    {
+        "id": 19,
+        "name": "baron palace",
+        "category": "Historical Sites",
+        "governorate": "Cairo",
+        "price": 150.0,
+        "rating": 4.7,
+        "visit_time": 2.0
+    }
+]

@@ -1,0 +1,46 @@
+{
+    "admin@gmail.com": {
+        "name": "System Admin",
+        "phone": "01000000000",
+        "email": "admin@gmail.com",
+        "gender": "Male",
+        "governorate": "Cairo",
+        "age": 30,
+        "national_id": "12345678901234",
+        "password": "admin123",
+        "role": "admin"
+    },
+    "as@gmail.com": {
+        "name": "3",
+        "phone": "01097920253",
+        "email": "as@gmail.com",
+        "gender": "Male",
+        "governorate": "Giza",
+        "age": 20,
+        "national_id": "14485148464541",
+        "password": "ana123",
+        "role": "user"
+    },
+    "sh@gmail.com": {
+        "name": "shahd",
+        "phone": "01025191225",
+        "email": "sh@gmail.com",
+        "gender": "Female",
+        "governorate": "Cairo",
+        "age": 26,
+        "national_id": "12389551865881",
+        "password": "sh1234",
+        "role": "user"
+    },
+    "mohamed@gmail.com": {
+        "name": "mohamed hany",
+        "phone": "01012345678",
+        "email": "mohamed@gmail.com",
+        "gender": "Male",
+        "governorate": "Cairo",
+        "age": 20,
+        "national_id": "12345678901234",
+        "password": "123456",
+        "role": "user"
+    }
+}
